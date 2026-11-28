@@ -9,3 +9,4 @@ import Collatz.Iteration
 import Collatz.Cycles
 import Collatz.Descent
 import Collatz.Main
+import Collatz.SixCycle

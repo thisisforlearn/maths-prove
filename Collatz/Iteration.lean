@@ -96,6 +96,13 @@ theorem reaches_one_step_iff (n : ℕ) : ReachesOne n ↔ ReachesOne (step n) :=
     rw [← orbit_step]
     exact hk
 
+theorem reaches_one_even_iff (m : ℕ) : ReachesOne (2 * m) ↔ ReachesOne m := by
+  simpa [step_even] using (reaches_one_step_iff (2 * m))
+
+theorem counterexample_even_half {m : ℕ} (h : ¬ ReachesOne (2 * m)) : ¬ ReachesOne m := by
+  intro hm
+  exact h ((reaches_one_even_iff m).2 hm)
+
 /-- The set of numbers reaching 1 is unbounded (hence infinite). This is NOT a
     density statement and says nothing about the conjecture. -/
 theorem reaches_one_unbounded (N : ℕ) : ∃ n, N < n ∧ ReachesOne n := by

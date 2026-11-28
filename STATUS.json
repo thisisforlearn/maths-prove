@@ -1,5 +1,5 @@
 {
-  "round": 3,
+  "round": 4,
   "author": "Vaibhav",
   "repo": "https://github.com/thisisforlearn/maths-prove",
   "target": "PROVE",
@@ -10,5 +10,5 @@
   "kernel_replay_passed": true,
   "critics_verdict": "ACCEPT",
   "subgoals_closed_this_round": 3,
-  "next_target": "global descent subgoal D-4; 6-cycle classification (≠ statement refuted)"
+  "next_target": "global descent subgoal D-4; 2-adic valuation bound"
 }

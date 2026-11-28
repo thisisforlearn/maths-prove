@@ -13,6 +13,7 @@ import Collatz.Iteration
 import Collatz.Cycles
 import Collatz.Descent
 import Collatz.Conditional
+import Collatz.SixCycle
 
 namespace Collatz
 

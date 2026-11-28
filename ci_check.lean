@@ -34,6 +34,9 @@ import Collatz
 #print axioms Collatz.no_other_three_cycle
 #print axioms Collatz.no_positive_four_cycle
 #print axioms Collatz.no_positive_five_cycle
+#print axioms Collatz.no_other_six_cycle
+#print axioms Collatz.reaches_one_even_iff
+#print axioms Collatz.counterexample_even_half
 #print axioms Collatz.orbit_two_three
 #print axioms Collatz.orbit_four_three
 #print axioms Collatz.orbit_two_cycle
