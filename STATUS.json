@@ -1,5 +1,5 @@
 {
-  "round": 8,
+  "round": 9,
   "author": "Vaibhav",
   "repo": "https://github.com/thisisforlearn/maths-prove",
   "target": "PROVE",
@@ -10,5 +10,5 @@
   "kernel_replay_passed": true,
   "critics_verdict": "ACCEPT",
   "subgoals_closed_this_round": 1,
-  "next_target": "9-cycle classification (round 9)"
+  "next_target": "consolidated small-cycle classification (round 10)"
 }
