@@ -15,6 +15,9 @@ import Collatz.Descent
 import Collatz.Conditional
 import Collatz.SixCycle
 import Collatz.SevenCycle
+import Collatz.EightCycle
+import Collatz.NineCycle
+import Collatz.SmallCycles
 
 namespace Collatz
 

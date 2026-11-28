@@ -1,5 +1,5 @@
 {
-  "round": 7,
+  "round": 8,
   "author": "Vaibhav",
   "repo": "https://github.com/thisisforlearn/maths-prove",
   "target": "PROVE",
@@ -9,6 +9,6 @@
   "axioms_used": ["propext", "Quot.sound"],
   "kernel_replay_passed": true,
   "critics_verdict": "ACCEPT",
-  "subgoals_closed_this_round": 2,
-  "next_target": "descent for n ≡ 3 mod 4 (the remaining conditional hypothesis)"
+  "subgoals_closed_this_round": 1,
+  "next_target": "9-cycle classification (round 9)"
 }

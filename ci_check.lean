@@ -36,6 +36,9 @@ import Collatz
 #print axioms Collatz.no_positive_five_cycle
 #print axioms Collatz.no_other_six_cycle
 #print axioms Collatz.no_other_seven_cycle
+#print axioms Collatz.no_other_eight_cycle
+#print axioms Collatz.no_other_nine_cycle
+#print axioms Collatz.small_cycle_classification
 #print axioms Collatz.orbit_two_of_mod_four_zero
 #print axioms Collatz.orbit_two_of_mod_four_two
 #print axioms Collatz.orbit_two_of_odd

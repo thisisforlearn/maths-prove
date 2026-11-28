@@ -11,3 +11,6 @@ import Collatz.Descent
 import Collatz.Main
 import Collatz.SixCycle
 import Collatz.SevenCycle
+import Collatz.EightCycle
+import Collatz.NineCycle
+import Collatz.SmallCycles
