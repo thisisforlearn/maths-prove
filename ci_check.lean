@@ -35,6 +35,10 @@ import Collatz
 #print axioms Collatz.no_positive_four_cycle
 #print axioms Collatz.no_positive_five_cycle
 #print axioms Collatz.no_other_six_cycle
+#print axioms Collatz.no_other_seven_cycle
+#print axioms Collatz.orbit_two_of_mod_four_zero
+#print axioms Collatz.orbit_two_of_mod_four_two
+#print axioms Collatz.orbit_two_of_odd
 #print axioms Collatz.reaches_one_even_iff
 #print axioms Collatz.counterexample_even_half
 #print axioms Collatz.orbit_two_three

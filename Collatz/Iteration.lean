@@ -74,6 +74,20 @@ theorem cycle_members_period_three {n : ℕ} (h : n = 1 ∨ n = 2 ∨ n = 4) (k 
   · exact orbit_two_cycle k
   · exact orbit_four_cycle k
 
+theorem orbit_two_of_mod_four_zero (n : ℕ) (h : n % 4 = 0) : orbit n 2 = n / 4 := by
+  have h2 : n % 2 = 0 := by omega
+  have h3 : (n / 2) % 2 = 0 := by omega
+  simp [orbit, step, h2, h3]
+  omega
+
+theorem orbit_two_of_mod_four_two (n : ℕ) (h : n % 4 = 2) : orbit n 2 = 3 * (n / 2) + 1 := by
+  have h2 : n % 2 = 0 := by omega
+  have h3 : (n / 2) % 2 = 1 := by omega
+  simp [orbit, step, h2, h3]
+
+theorem orbit_two_of_odd (n : ℕ) (h : n % 2 = 1) : orbit n 2 = (3 * n + 1) / 2 := by
+  simpa [orbit] using step_step_of_odd n h
+
 theorem orbit_step (n k : ℕ) : orbit (step n) k = orbit n (k + 1) := by
   induction k with
   | zero => simp [orbit]
