@@ -1,0 +1,15 @@
+=== [1/5] source integrity ===
+=== [2/5] lake build + capped kernel check ===
+OK: build and kernel check passed in 2.6s
+=== [3/5] finite verification statement ===
+OK: verified_first_1000 has its full statement and kernel proof
+=== [4/5] axiom audit ===
+OK: only built-in propext / Quot.sound axioms used
+=== [5/5] independent clean-directory replay ===
+lake.exe : info: collatz: no previous manifest, creating one from scratch
+At D:\maths-prove\ci.ps1:70 char:11
++ $replay = & lake build 2>&1
++           ~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (info: collatz: ...ne from scratch:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

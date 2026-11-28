@@ -1,0 +1,14 @@
+{
+  "round": 1,
+  "author": "Vaibhav",
+  "repo": "https://github.com/thisisforlearn/maths-prove",
+  "target": "PROVE",
+  "final_theorem_present": false,
+  "sorry_count": 0,
+  "banned_tokens_present": false,
+  "axioms_used": ["propext", "Quot.sound"],
+  "kernel_replay_passed": true,
+  "critics_verdict": "ACCEPT",
+  "subgoals_closed_this_round": 4,
+  "next_target": "2-adic valuation bound on (3n+1)/2; then descent subgoal D-4"
+}
