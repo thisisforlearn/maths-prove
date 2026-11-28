@@ -46,6 +46,34 @@ theorem reaches_pow_two_double {n k : ℕ} (h : orbit n k = 1) :
   rw [orbit_add]
   simp [orbit, step_even, h]
 
+theorem orbit_two_three : orbit 2 3 = 2 := by decide
+theorem orbit_four_three : orbit 4 3 = 4 := by decide
+
+theorem orbit_two_cycle (k : ℕ) : orbit 2 (3 * k) = 2 := by
+  induction k with
+  | zero => simp [orbit]
+  | succ k ih =>
+      rw [Nat.mul_succ]
+      rw [orbit_add]
+      rw [ih]
+      exact orbit_two_three
+
+theorem orbit_four_cycle (k : ℕ) : orbit 4 (3 * k) = 4 := by
+  induction k with
+  | zero => simp [orbit]
+  | succ k ih =>
+      rw [Nat.mul_succ]
+      rw [orbit_add]
+      rw [ih]
+      exact orbit_four_three
+
+theorem cycle_members_period_three {n : ℕ} (h : n = 1 ∨ n = 2 ∨ n = 4) (k : ℕ) :
+    orbit n (3 * k) = n := by
+  rcases h with rfl | rfl | rfl
+  · exact orbit_one_cycle k
+  · exact orbit_two_cycle k
+  · exact orbit_four_cycle k
+
 theorem orbit_step (n k : ℕ) : orbit (step n) k = orbit n (k + 1) := by
   induction k with
   | zero => simp [orbit]

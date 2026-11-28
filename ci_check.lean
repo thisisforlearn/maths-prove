@@ -34,6 +34,11 @@ import Collatz
 #print axioms Collatz.no_other_three_cycle
 #print axioms Collatz.no_positive_four_cycle
 #print axioms Collatz.no_positive_five_cycle
+#print axioms Collatz.orbit_two_three
+#print axioms Collatz.orbit_four_three
+#print axioms Collatz.orbit_two_cycle
+#print axioms Collatz.orbit_four_cycle
+#print axioms Collatz.cycle_members_period_three
 #print axioms Collatz.orbit_step
 #print axioms Collatz.reaches_one_step_iff
 #print axioms Collatz.collatz_odd_descent_conditional
@@ -41,6 +46,8 @@ import Collatz
 #print axioms Collatz.collatz_conditional
 #print axioms Collatz.odd_three_add_one_even
 #print axioms Collatz.two_dvd_three_add_one
+#print axioms Collatz.accelerated_odd_of_mod_four_three
+#print axioms Collatz.accelerated_even_of_mod_four_one
 #print axioms Collatz.step_pow_two_succ
 #print axioms Collatz.orbit_pow_two
 #print axioms Collatz.reaches_pow_two_double

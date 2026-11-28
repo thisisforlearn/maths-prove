@@ -49,4 +49,10 @@ theorem odd_three_add_one_even (n : ℕ) (h : n % 2 = 1) :
 theorem two_dvd_three_add_one (n : ℕ) (h : n % 2 = 1) :
     2 ∣ 3 * n + 1 := Nat.dvd_iff_mod_eq_zero.mpr (odd_three_add_one_even n h)
 
+theorem accelerated_odd_of_mod_four_three (n : ℕ) (h : n % 4 = 3) :
+    ((3 * n + 1) / 2) % 2 = 1 := by omega
+
+theorem accelerated_even_of_mod_four_one (n : ℕ) (h : n % 4 = 1) :
+    ((3 * n + 1) / 2) % 2 = 0 := by omega
+
 end Collatz
