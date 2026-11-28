@@ -2,7 +2,7 @@
 
 Author: Vaibhav (https://github.com/thisisforlearn)
 
-Status: round 1. No kernel-accepted `collatz_proved` or `collatz_disproved` object. See `BLOCKER.md`, `STATUS.json`.
+Status: round 2. No kernel-accepted `collatz_proved` or `collatz_disproved` object. See `BLOCKER.md`, `STATUS.json`.
 
 Toolchain: Lean v4.36.0 (pinned in `lean-toolchain`), Std only, Lake 5. No Mathlib dependency.
 
