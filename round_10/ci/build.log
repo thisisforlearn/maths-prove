@@ -1,0 +1,4 @@
+ℹ [24/28] Replayed Collatz.Main
+info: Collatz/Main.lean:24:0: Collatz.CollatzConjecture : Prop
+info: Collatz/Main.lean:25:0: Collatz.ReachesOne (n : ℕ) : Prop
+Build completed successfully (28 jobs).
