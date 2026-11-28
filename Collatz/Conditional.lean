@@ -54,4 +54,27 @@ theorem collatz_odd_descent_conditional
       rw [hstep]
       exact hj)
 
+/-- A least counterexample (if one exists) must be odd: its half would be a
+    smaller counterexample. Statement only; no counterexample is asserted. -/
+theorem least_counterexample_is_odd (n : ℕ) (hn : 0 < n)
+    (hmin : ∀ m : ℕ, 0 < m → m < n → ReachesOne m)
+    (hbad : ¬ ReachesOne n) : n % 2 = 1 := by
+  by_cases hodd' : n % 2 = 1
+  · exact hodd'
+  · exfalso
+    have hmodlt : n % 2 < 2 := Nat.mod_lt n (by omega)
+    have heven : n % 2 = 0 := by omega
+    have h2 : 2 * (n / 2) = n := by
+      have hdiv := Nat.div_add_mod n 2
+      rw [heven] at hdiv
+      omega
+    have hpos : 0 < n / 2 := by omega
+    have hlt : n / 2 < n := by omega
+    have hhalf : ¬ ReachesOne (n / 2) := by
+      intro hm
+      apply hbad
+      rw [← h2]
+      exact (reaches_one_even_iff (n / 2)).2 hm
+    exact hhalf (hmin (n / 2) hpos hlt)
+
 end Collatz

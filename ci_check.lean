@@ -45,6 +45,7 @@ import Collatz
 #print axioms Collatz.orbit_step
 #print axioms Collatz.reaches_one_step_iff
 #print axioms Collatz.collatz_odd_descent_conditional
+#print axioms Collatz.least_counterexample_is_odd
 #print axioms Collatz.reaches_one_unbounded
 #print axioms Collatz.collatz_conditional
 #print axioms Collatz.odd_three_add_one_even
