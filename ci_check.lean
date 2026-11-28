@@ -50,6 +50,8 @@ import Collatz
 #print axioms Collatz.reaches_one_step_iff
 #print axioms Collatz.collatz_odd_descent_conditional
 #print axioms Collatz.least_counterexample_is_odd
+#print axioms Collatz.descent_mod_four_one
+#print axioms Collatz.collatz_mod_four_descent_conditional
 #print axioms Collatz.reaches_one_unbounded
 #print axioms Collatz.collatz_conditional
 #print axioms Collatz.odd_three_add_one_even

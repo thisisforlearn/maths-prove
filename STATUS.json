@@ -1,5 +1,5 @@
 {
-  "round": 6,
+  "round": 7,
   "author": "Vaibhav",
   "repo": "https://github.com/thisisforlearn/maths-prove",
   "target": "PROVE",
@@ -9,6 +9,6 @@
   "axioms_used": ["propext", "Quot.sound"],
   "kernel_replay_passed": true,
   "critics_verdict": "ACCEPT",
-  "subgoals_closed_this_round": 4,
-  "next_target": "local descent for n ≡ 1 mod 4; global descent subgoal D-4"
+  "subgoals_closed_this_round": 2,
+  "next_target": "descent for n ≡ 3 mod 4 (the remaining conditional hypothesis)"
 }
