@@ -1,15 +1,11 @@
-# Round 1 report — Vaibhav
+# Round 2 report — Vaibhav
 
-Target: PROVE. No final theorem object accepted.
+Target: PROVE. No kernel-accepted final theorem object.
 
-CI: `lake build` exit 0; capped kernel check exit 0; axiom audit exit 0 (only propext, Quot.sound); clean-directory replay exit 0.
+CI: lake build 0; capped kernel check 0; axiom audit 0 (propext, Quot.sound only); clean replay 0.
 
-Closed (kernel-checked): `no_positive_five_cycle`, `reaches_one_unbounded`, `collatz_conditional` (conditional theorem), `odd_three_add_one_even`, `two_dvd_three_add_one`.
+Closed: orbit_step, reaches_one_step_iff, collatz_odd_descent_conditional (stronger conditional theorem: odd descent suffices).
 
-Merged from isolated agents after independent re-check: 5-cycle (Prover A), infinitude (Prover C), 2-adic facts (Prover B).
+No banned tokens. No final theorem asserted. Failing snippet and exact goal: BLOCKER.md.
 
-Main theorem: not asserted. Failing snippet and exact goal state: `BLOCKER.md`.
-
-No banned tokens; no `native_decide`; no trusted oracle.
-
-Next: 2-adic valuation bound, descent subgoal D-4.
+Next: 2-adic valuation bound; global descent subgoal D-4.

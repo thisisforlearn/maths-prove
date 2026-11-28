@@ -46,6 +46,28 @@ theorem reaches_pow_two_double {n k : ℕ} (h : orbit n k = 1) :
   rw [orbit_add]
   simp [orbit, step_even, h]
 
+theorem orbit_step (n k : ℕ) : orbit (step n) k = orbit n (k + 1) := by
+  induction k with
+  | zero => simp [orbit]
+  | succ k ih => simp [orbit, ih]
+
+theorem reaches_one_step_iff (n : ℕ) : ReachesOne n ↔ ReachesOne (step n) := by
+  constructor
+  · rintro ⟨k, hk⟩
+    cases k with
+    | zero =>
+        simp at hk
+        subst n
+        exact ⟨2, by decide⟩
+    | succ k =>
+        refine ⟨k, ?_⟩
+        rw [orbit_step]
+        exact hk
+  · rintro ⟨k, hk⟩
+    refine ⟨k + 1, ?_⟩
+    rw [← orbit_step]
+    exact hk
+
 /-- The set of numbers reaching 1 is unbounded (hence infinite). This is NOT a
     density statement and says nothing about the conjecture. -/
 theorem reaches_one_unbounded (N : ℕ) : ∃ n, N < n ∧ ReachesOne n := by

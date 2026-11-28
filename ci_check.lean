@@ -34,6 +34,9 @@ import Collatz
 #print axioms Collatz.no_other_three_cycle
 #print axioms Collatz.no_positive_four_cycle
 #print axioms Collatz.no_positive_five_cycle
+#print axioms Collatz.orbit_step
+#print axioms Collatz.reaches_one_step_iff
+#print axioms Collatz.collatz_odd_descent_conditional
 #print axioms Collatz.reaches_one_unbounded
 #print axioms Collatz.collatz_conditional
 #print axioms Collatz.odd_three_add_one_even
